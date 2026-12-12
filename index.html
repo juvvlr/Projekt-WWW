@@ -113,12 +113,54 @@
       </div>
     </section>
 
+    <section class="sekcja" aria-labelledby="newsletter-tytul">
+      <div class="container">
+        <div class="newsletter">
+          <div>
+            <h2 id="newsletter-tytul">Pocztówka raz w miesiącu</h2>
+            <p class="mb-0">Nowe wpisy, tanie loty, które wypatrzyłam, i jedno zdjęcie, które nie trafiło na bloga :)</p>
+          </div>
+          <form data-modal="modalNewsletter">
+            <label for="newsletter-email" class="visually-hidden">Adres e-mail</label>
+            <div class="input-group">
+              <input type="email" class="form-control form-control-lg" id="newsletter-email" name="newsletter"
+                     placeholder="twoj@email.pl" autocomplete="email" required>
+              <button class="btn btn-akcent" type="submit">Zapisz mnie</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- pop-up po zapisie do newslettera -->
+  <div class="modal fade" id="modalNewsletter" tabindex="-1" aria-labelledby="modalNewsletterTytul" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-4" id="modalNewsletterTytul">Dziękuję za zapis!</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+        </div>
+        <div class="modal-body">
+          <p class="mb-0">Pierwsza pocztówka przyjdzie na początku miesiąca. Do zobaczenia w skrzynce!</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-akcent" data-bs-dismiss="modal">Super</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
     <footer class="site-footer">
     <div class="container">
       <p class="mb-1">&copy; 2026 "W tę i we w tę". Projekt zaliczeniowy :)</p>
       <p class="mb-0"><a href="mailto:kontakt@wteiwewte.pl">kontakt@wteiwewte.pl</a></p>
     </div>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
 
 </body>
 </html>
