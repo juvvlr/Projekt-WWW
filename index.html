@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="W tę i we w tę - blog o podróżach, przygodach i wędrówkach.">
   <title>W tę i we w tę</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 
-  <!-- Czcionki: Fraunces (nagłówki), DM Sans (tekst), Caveat (notatki odręczne) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&amp;family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
@@ -22,6 +22,7 @@
     <nav class="navbar navbar-expand-lg" aria-label="Menu główne">
       <div class="container">
         <a class="navbar-brand" href="index.html">
+            <img src="zdjecia/icon.svg" alt="" width="32" height="32">
           W tę i we w tę
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
@@ -54,33 +55,49 @@
         </div>
       </div>
     </section>
-    <section aria-labelledby="wpisy-tytul">
-      <h2 id="wpisy-tytul" class="tytul-sekcji">Najnowsze wpisy</h2>
-      <div class="wpisy">
-        <article class="karta">
-          <img src="zdjecia/islandia.svg" alt="Wodospad na Islandii">
+
+    <section class="sekcja" id="wpisy" aria-labelledby="wpisy-tytul">
+      <div class="container">
+        <div class="naglowek-sekcji">
           <div>
-            <time datetime="2026-11-28">28 listopada 2026</time>
-            <h3>Islandia na wypasie</h3>
-            <p>Dziesięć dni spędzonych na wyspie przy wypasaniu owiec.</p>
+            <h2 id="wpisy-tytul" class="tytul-sekcji">Najnowsze wpisy</h2>
           </div>
-        </article>
-        <article class="karta">
-          <img src="zdjecia/kioto.svg" alt="Pagoda i kwitnąca wiśnia w Kioto">
-          <div>
-            <time datetime="2026-10-14">14 października 2026</time>
-            <h3>Kioto poza sezonem</h3>
-            <p>Świątynie o świcie i miejsca, do których nie dojeżdżają wycieczki.</p>
-          </div>
-        </article>
-        <article class="karta">
-          <img src="zdjecia/maroko.svg" alt="Wielbłądy na wydmach Sahary o zachodzie słońca">
-          <div>
-            <time datetime="2026-09-02">2 września 2026</time>
-            <h3>Noc na Saharze</h3>
-            <p>Jak wygląda wycieczka na pustynię i co warto ze sobą zabrać?</p>
-          </div>
-        </article>
+        </div>
+        <div class="siatka-wpisow">
+          <article class="karta">
+            <figure class="karta__obraz">
+              <img src="zdjecia/islandia.svg" alt="Wodospad na Islandii" width="1200" height="800" loading="lazy">
+              <span class="badge">Islandia</span>
+            </figure>
+            <div class="karta__tresc">
+              <h3>Islandia na wypasie</h3>
+              <p>Dziesięć dni spędzonych na wyspie przy wypasaniu owiec.</p>
+              <p class="karta__meta"><time datetime="2026-11-28">28 listopada 2026</time></p>
+            </div>
+          </article>
+          <article class="karta">
+            <figure class="karta__obraz">
+              <img src="zdjecia/kioto.svg" alt="Wielopiętrowa pagoda i gałąź kwitnącej wiśni" width="1200" height="800" loading="lazy">
+              <span class="badge">Japonia</span>
+            </figure>
+            <div class="karta__tresc">
+              <h3>Kioto poza szczytem sezonu</h3>
+              <p>Świątynie o świcie, bary z ramenem dla miejscowych i dzielnice, do których nie dojeżdżają autokary.</p>
+              <p class="karta__meta"><time datetime="2026-10-14">14 października 2026</time></p>
+            </div>
+          </article>
+          <article class="karta">
+            <figure class="karta__obraz">
+              <img src="zdjecia/maroko.svg" alt="Rodzina wielbłądów na wydmach o zachodzie słońca" width="1200" height="800" loading="lazy">
+              <span class="badge">Maroko</span>
+            </figure>
+            <div class="karta__tresc">
+              <h3>Noc na Saharze: czego nikt nie mówi</h3>
+              <p>Jak wygląda wycieczka na pustynię i co warto ze sobą zabrać?</p>
+              <p class="karta__meta"><time datetime="2026-09-02">2 września 2026</time></p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
