@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Ilustracja: wodospad spadający z zielonego klifu na Islandii">
+<title>Ilustracja: wodospad spadający z zielonego klifu na Islandii</title>
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9cc3cf"/><stop offset="1" stop-color="#e8f1ef"/></linearGradient><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.08 0"/><feComposite operator="in" in2="SourceGraphic"/></filter></defs>
+<rect width="1200" height="800" fill="url(#s)"/>
+<path d="M-20,820 L-20,304 L88,308 L195,299 L285,330 L340,330 L425,375 L487,330 L545,272 L602,368 L706,359 L767,302 L877,347 L968,326 L1078,264 L1145,361 L1197,351 L1240,820 Z" fill="#b9cfd3"/>
+<path d="M-20,820 L-20,330 L380,300 L520,320 L520,820 Z" fill="#3e5a4b"/>
+<path d="M680,820 L680,320 L860,290 L1240,330 L1240,820 Z" fill="#3e5a4b"/>
+<path d="M500,320 L700,320 L700,820 L500,820 Z" fill="#2c4339"/>
+<path d="M540,318 C560,500 540,600 520,700 L680,700 C660,600 640,500 660,318 Z" fill="#eef6f6"/>
+<rect x="545" y="533" width="3" height="67" fill="#b5d3d8" opacity=".8"/>
+<rect x="579" y="576" width="3" height="78" fill="#b5d3d8" opacity=".8"/>
+<rect x="580" y="474" width="3" height="96" fill="#b5d3d8" opacity=".8"/>
+<rect x="551" y="623" width="3" height="42" fill="#b5d3d8" opacity=".8"/>
+<rect x="627" y="583" width="3" height="41" fill="#b5d3d8" opacity=".8"/>
+<rect x="632" y="440" width="3" height="86" fill="#b5d3d8" opacity=".8"/>
+<rect x="546" y="344" width="3" height="54" fill="#b5d3d8" opacity=".8"/>
+<rect x="650" y="389" width="3" height="100" fill="#b5d3d8" opacity=".8"/>
+<rect x="647" y="613" width="3" height="68" fill="#b5d3d8" opacity=".8"/>
+<rect x="584" y="487" width="3" height="102" fill="#b5d3d8" opacity=".8"/>
+<rect x="557" y="555" width="3" height="104" fill="#b5d3d8" opacity=".8"/>
+<rect x="640" y="341" width="3" height="116" fill="#b5d3d8" opacity=".8"/>
+<rect x="555" y="432" width="3" height="89" fill="#b5d3d8" opacity=".8"/>
+<rect x="646" y="432" width="3" height="114" fill="#b5d3d8" opacity=".8"/>
+<rect x="605" y="424" width="3" height="65" fill="#b5d3d8" opacity=".8"/>
+<rect x="565" y="353" width="3" height="52" fill="#b5d3d8" opacity=".8"/>
+<rect x="621" y="629" width="3" height="53" fill="#b5d3d8" opacity=".8"/>
+<rect x="550" y="626" width="3" height="83" fill="#b5d3d8" opacity=".8"/>
+<rect x="590" y="401" width="3" height="88" fill="#b5d3d8" opacity=".8"/>
+<rect x="636" y="467" width="3" height="74" fill="#b5d3d8" opacity=".8"/>
+<ellipse cx="600" cy="710" rx="260" ry="50" fill="#ffffff" opacity=".7"/>
+<path d="M-20,820 L-20,690 Q300,660 600,720 Q900,670 1240,700 L1240,820 Z" fill="#5f8a5f"/>
+<path d="M-20,820 L-20,300 Q100,280 380,300 L380,330 Q200,320 -20,345 Z" fill="#6f9a63"/>
+<path d="M680,320 Q900,280 1240,330 L1240,355 Q900,310 680,345 Z" fill="#6f9a63"/>
+<rect width="1200" height="800" filter="url(#grain)" fill="#fff"/>
+</svg>
