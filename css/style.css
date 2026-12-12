@@ -289,6 +289,72 @@ img {max-width: 100%; height: auto; display: block;}
   font-size: .85rem;
 }
 
+/* pasek z liczbami (glowna) */
+.liczby {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+}
+.liczby li { flex: 1 1 160px; } 
+.liczby strong {
+  display: block;
+  font-family: var(--font-naglowki);
+  font-size: 3rem;
+  color: var(--ochra);
+}
+/* separatorki miedzy liczbami */
+.liczby li ~ li { border-left: 1px solid rgba(243, 237, 226, .25); }
+
+/* destynacje */
+.naglowek-strony { padding-block: 4rem 2.5rem; }
+
+.naglowek-strony p {
+  max-width: 60ch;
+  font-size: 1.15rem;
+  color: var(--szary);
+}
+
+.menu-kontynentow {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding-block: .8rem;
+  background-color: var(--piasek);
+  border-bottom: 1px solid var(--piasek-ciemny);
+}
+.menu-kontynentow .nav-link {
+  color: var(--morski);
+  font-weight: 600;
+  border-radius: 999px;
+  transition: background-color .3s, color .3s;
+}
+.menu-kontynentow .nav-link:hover {
+  background-color: var(--morski);
+  color: var(--piasek);
+}
+
+
+/* sekcja o mnie */
+.o-mnie-intro {
+  display: grid;
+  grid-template-columns: minmax(220px, 360px) 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+.portret {
+  margin: 0;
+  text-align: center;
+}
+.portret img {
+  border-radius: 50%;
+  box-shadow: var(--cien);
+}
+
 /* stopka */
 .site-footer {
   padding-block: 2rem;
