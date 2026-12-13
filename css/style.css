@@ -3,8 +3,8 @@
   --morski-ciemny: #143640;
   --piasek: #f3ede2;
   --piasek-ciemny: #e6dccb;
-  --terakota: #c4593a;
-  --ochra: #e8b44c;
+  --pomaranczowy-ciemny: #c4593a;
+  --pomaranczowy: #e8b44c;
   --tekst: #1e2a2e;
   --szary: #5b6669;
   --bialy: #fffdf9;
@@ -42,7 +42,7 @@ img {max-width: 100%; height: auto; display: block;}
   left: 1rem;
   z-index: 2000;
   padding: .75rem 1.25rem;
-  background: var(--ochra);
+  background: var(--pomaranczowy);
   color: var(--tekst);
   font-weight: 700;
 }
@@ -51,7 +51,7 @@ img {max-width: 100%; height: auto; display: block;}
 }
 
 :focus-visible {
-  outline: 3px solid var(--ochra);
+  outline: 3px solid var(--pomaranczowy);
   outline-offset: 3px;
 }
 
@@ -76,11 +76,11 @@ img {max-width: 100%; height: auto; display: block;}
   transition: color .3s;
 }
 .navbar-nav > .nav-item > .nav-link:hover {
-  color: var(--terakota);
+  color: var(--pomaranczowy-ciemny);
 }
 
 .navbar-nav .nav-link[aria-current="page"] {
-  color: var(--terakota);
+  color: var(--pomaranczowy-ciemny);
   font-weight: 700;
 }
 
@@ -104,7 +104,7 @@ img {max-width: 100%; height: auto; display: block;}
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--terakota);
+  color: var(--pomaranczowy-ciemny);
 }
 .nadtytul::before {
   content: "";
@@ -118,7 +118,7 @@ img {max-width: 100%; height: auto; display: block;}
 
 .hero .nadtytul,
 .sekcja--ciemna .nadtytul {
-  color: var(--ochra);
+  color: var(--pomaranczowy);
 }
 
 .tytul-sekcji::before {
@@ -128,7 +128,7 @@ img {max-width: 100%; height: auto; display: block;}
   height: 3px;
   margin-right: 10px;
   vertical-align: middle;
-  background-color: var(--terakota);
+  background-color: var(--pomaranczowy-ciemny);
 }
 
 .naglowek-sekcji {
@@ -157,7 +157,7 @@ img {max-width: 100%; height: auto; display: block;}
   transition: background-color .3s, color .3s, transform .3s;
 }
 .btn-akcent {
-  background-color: var(--terakota);
+  background-color: var(--pomaranczowy-ciemny);
   color: #fff;
 }
 .btn-akcent:hover {
@@ -208,7 +208,7 @@ img {max-width: 100%; height: auto; display: block;}
 }
 .hero h1 em {
   font-weight: 400;
-  color: var(--ochra);
+  color: var(--pomaranczowy);
 }
 .hero__lead {
   font-size: 1.2rem;
@@ -305,7 +305,7 @@ img {max-width: 100%; height: auto; display: block;}
   display: block;
   font-family: var(--font-naglowki);
   font-size: 3rem;
-  color: var(--ochra);
+  color: var(--pomaranczowy);
 }
 /* separatorki miedzy liczbami */
 .liczby li ~ li { border-left: 1px solid rgba(243, 237, 226, .25); }
@@ -330,7 +330,7 @@ img {max-width: 100%; height: auto; display: block;}
   color: var(--szary);
 }
 
-.breadcrumb a { color: var(--terakota); }
+.breadcrumb a { color: var(--pomaranczowy-ciemny); }
 
 .menu-kontynentow {
   position: sticky;
@@ -366,6 +366,54 @@ img {max-width: 100%; height: auto; display: block;}
 .portret img {
   border-radius: 50%;
   box-shadow: var(--cien);
+}
+
+
+/* formularz kontaktowy*/
+.kontakt {
+  background-color: var(--piasek-ciemny);
+}
+.kontakt-uklad {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.formularz {
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background-color: var(--bialy);
+  border-radius: calc(var(--promien) * 1.5);
+  box-shadow: var(--cien);
+}
+.formularz .form-label {
+  font-weight: 600;
+}
+/* Gwiazdka przy polach wymaganych */
+.wymagane::after {
+  content: " *";
+  color: var(--pomaranczowy-ciemny);
+}
+
+.dane-kontaktowe {
+  padding: 0;
+  list-style: none;
+}
+.dane-kontaktowe li {
+  display: flex;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+.dane-kontaktowe li + li {
+  border-top: 1px solid var(--bialy);
+}
+.dane-kontaktowe .ikona {
+  flex: 0 0 44px;
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--morski);
+  color: var(--pomaranczowy);
 }
 
 /* stopka */

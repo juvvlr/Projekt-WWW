@@ -58,11 +58,82 @@
       </div>
     </section>
 
-        <footer class="site-footer">
+    <section class="sekcja kontakt" id="kontakt" aria-labelledby="kontakt-tytul">
+      <div class="container">
+        <span class="nadtytul">Kontakt</span>
+        <h2 id="kontakt-tytul">Napisz do mnie!</h2>
+        <p class="lead mb-4">Planujesz wyjazd i masz pytanie o trasę? A może chcesz zaproponować współpracę? Odpisuję zwykle w ciągu kilku dni :)</p>
+        <div class="kontakt-uklad">
+          <form class="formularz" data-modal="modalKontakt" aria-labelledby="formularz-tytul">
+            <h3 id="formularz-tytul" class="mb-3">Formularz kontaktowy</h3>
+            <p class="small text-body-secondary">Pola oznaczone gwiazdką (*) są wymagane.</p>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="imie" class="form-label wymagane">Imię</label>
+                <input type="text" class="form-control" id="imie" name="imie" autocomplete="given-name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label wymagane">E-mail</label>
+                <input type="email" class="form-control" id="email" name="email" autocomplete="email" required aria-describedby="email-pomoc">
+              </div>
+              <div class="col-12">
+                <label for="temat" class="form-label wymagane">Temat</label>
+                <select class="form-select" id="temat" name="temat" required>
+                  <option value="" selected disabled>Wybierz temat…</option>
+                  <option>Pytanie o podróż</option>
+                  <option>Współpraca</option>
+                  <option>Błąd na stronie</option>
+                  <option>Coś innego</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="wiadomosc" class="form-label wymagane">Wiadomość</label>
+                <textarea class="form-control" id="wiadomosc" name="wiadomosc" rows="5" minlength="10" required></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="zgoda" required>
+                  <label class="form-check-label wymagane" for="zgoda">
+                    Akceptuję <a href="#" data-bs-toggle="modal" data-bs-target="#prywatnosc">politykę prywatności</a>
+                  </label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-akcent btn-lg" type="submit">Wyślij wiadomość</button>
+              </div>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <!-- pop-up po wyslaniu formularza -->
+  <div class="modal fade" id="modalKontakt" tabindex="-1" aria-labelledby="modalKontaktTytul" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-4" id="modalKontaktTytul">Wiadomość wysłana!</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+        </div>
+        <div class="modal-body">
+          <p>Dzięki za wiadomość :) Odpiszę najszybciej, jak to możliwe! </p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-akcent" data-bs-dismiss="modal">Zamknij</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <footer class="site-footer">
     <div class="container">
       <p class="mb-1">&copy; 2026 "W tę i we w tę". Projekt zaliczeniowy :)</p>
       <p class="mb-0"><a href="mailto:kontakt@wteiwewte.pl">kontakt@wteiwewte.pl</a></p>
     </div>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+
 </body>
 </html>
