@@ -79,6 +79,7 @@ img {max-width: 100%; height: auto; display: block;}
   color: var(--pomaranczowy-ciemny);
 }
 
+/* obecna strona */
 .navbar-nav .nav-link[aria-current="page"] {
   color: var(--pomaranczowy-ciemny);
   font-weight: 700;
@@ -489,4 +490,19 @@ img {max-width: 100%; height: auto; display: block;}
   .siatka-wpisow {
     grid-template-columns: 1fr;
 }
+  .liczby li ~ li {
+    border-left: none;
+  }
+
+  .destynacja,
+  .o-mnie-intro {
+    grid-template-columns: 1fr;
+  }
+  .destynacja:nth-of-type(even) .destynacja__obraz {
+    order: 0;
+  }
+  .portret {
+    max-width: 240px;
+    margin-inline: auto;
+  }
 }
