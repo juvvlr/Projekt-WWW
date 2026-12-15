@@ -424,6 +424,52 @@ img {max-width: 100%; height: auto; display: block;}
   box-shadow: var(--cien);
 }
 
+/* oś czasu */
+.os-czasu {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.os-czasu::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 7.5rem;
+  width: 2px;
+  background-color: rgba(243, 237, 226, .3);
+}
+.os-czasu li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 3rem;
+  padding-bottom: 2rem;
+}
+.os-czasu li::after {
+  content: "";
+  position: absolute;
+  left: calc(7.5rem - 7px);
+  top: .45rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--pomaranczowy);
+  transition: transform .3s;
+}
+.os-czasu li:hover::after { transform: scale(1.4); }
+.os-czasu .rok {
+  font-family: var(--font-naglowki);
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: right;
+  color: var(--pomaranczowy);
+}
+.os-czasu h3 { font-size: 1.2rem; }
+.os-czasu p { margin: 0;}
+
 
 /* formularz kontaktowy*/
 .kontakt {
@@ -505,4 +551,14 @@ img {max-width: 100%; height: auto; display: block;}
     max-width: 240px;
     margin-inline: auto;
   }
+
+  .os-czasu::before { left: .45rem; }
+  .os-czasu li {
+    grid-template-columns: 1fr;
+    gap: .2rem;
+    padding-left: 2rem;
+  }
+  .os-czasu li::after { left: 0; }
+  .os-czasu .rok { text-align: left; }
+
 }
