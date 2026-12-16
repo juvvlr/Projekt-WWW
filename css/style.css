@@ -533,6 +533,11 @@ img {max-width: 100%; height: auto; display: block;}
     display: none;
   }
 
+  .newsletter,
+  .kontakt-uklad {
+  grid-template-columns: 1fr;
+}
+
   .siatka-wpisow {
     grid-template-columns: 1fr;
 }
